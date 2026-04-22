@@ -1,0 +1,10 @@
+{
+    "name": "service-documenter",
+    "description": "Generate structured docs/ for any microservice — polyglot, any framework, any database.",
+    "version": "1.0.0",
+    "author": {
+      "name": "shipu"
+    },
+    "homepage": "https://github.com/shipu/service-documenter",
+    "repository": "https://github.com/shipu/service-documenter"
+  }
