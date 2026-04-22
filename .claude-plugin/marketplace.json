@@ -1,0 +1,17 @@
+{
+    "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "name": "service-documenter",
+    "description": "Generate structured documentation for any microservice — polyglot, any framework, any database.",
+    "owner": {
+      "name": "Shipu",
+      "url": "https://github.com/Shipu"
+    },
+    "plugins": [
+      {
+        "name": "service-documenter",
+        "description": "Analyze any microservice codebase and generate full docs/ including API, database schema, events, ADRs and more.",
+        "source": "./",
+        "category": "productivity"
+      }
+    ]
+  }
